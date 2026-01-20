@@ -1,0 +1,13 @@
+mi_primer_lakehouse:
+  outputs:
+    dev:
+      host: localhost
+      method: thrift
+      poll_interval: 5
+      port: 10000
+      query_retries: 5
+      query_timeout: 20
+      schema: analytics
+      threads: 4
+      type: spark
+  target: dev
